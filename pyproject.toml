@@ -1,0 +1,9 @@
+[project]
+name = "treino-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Renato Moreira", email = "renato.dev7@outlook.com"}]
+requires-python = ">=3.13.7"
+dependencies = []
